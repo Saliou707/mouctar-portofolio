@@ -273,21 +273,21 @@ export default function Home() {
                   name: "Fatoumata & Amadou",
                   role: "Mariage Traditionnel",
                   content: "Mouctar a su capturer chaque émotion de notre mariage avec une discrétion et un professionnalisme exemplaires. Les photos sont sublimes !",
-                  avatar: "/portfolio/mariage/photo_1_2026-02-04_15-05-10.jpg",
+                  avatar: "/portfolio/mariage/photo_1_2026-02-07_20-32-01.jpg",
                   rating: 5
                 },
                 {
                   name: "Ousmane Sylla",
                   role: "Directeur Événementiel",
                   content: "Une collaboration parfaite pour nos concerts. La réactivité et la qualité des vidéos MP4 livrées en 48h ont fait toute la différence.",
-                  avatar: "/portfolio/concert/photo_2026-01-29_16-44-11.jpg",
+                  avatar: "/portfolio/concert/photo_2026-01-29_16-44-36.jpg",
                   rating: 5
                 },
                 {
                   name: "Mariama Camara",
                   role: "Baptême & Célébration",
                   content: "Magnifique travail sur la lumière et les détails. Il a su honorer notre culture avec authenticité. Je recommande à 100% !",
-                  avatar: "/portfolio/baptemes/photo_1_2026-02-04_15-04-44.jpg",
+                  avatar: "/portfolio/baptemes/photo_1_2026-02-07_20-37-19.jpg",
                   rating: 5
                 }
               ].map((testimonial, i) => (
